@@ -1,0 +1,66 @@
+# Python environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache and tooling
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environment variables
+.env
+
+# Raw and intermediate data
+data/raw/*
+data/interim/*
+
+# Processed data: ignore generated processed files by default
+data/processed/*
+
+# Keep data folder placeholders
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+
+# Keep prepared DuckDB database for Streamlit deployment demo
+!data/processed/eurobank_monitor.duckdb
+
+# Generated outputs
+outputs/figures/*
+outputs/tables/*
+outputs/reports/*
+
+# Keep output folder placeholders
+!outputs/figures/.gitkeep
+!outputs/tables/.gitkeep
+!outputs/reports/.gitkeep
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
+logs/
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+
+
